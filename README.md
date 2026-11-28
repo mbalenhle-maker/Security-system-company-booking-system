@@ -27,7 +27,7 @@ Each booking is saved to a CSV file the owner can open in Excel, emergencies are
 
 **Use case diagram**
 
-- [Use case diagram](diagram(6).pdf)
+- [Use case diagram](diagram%20(6).pdf)
 
 **Class diagram**
 
