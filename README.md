@@ -23,6 +23,20 @@ Instead of relying on a phone call, a customer submits a booking form:
 
 Each booking is saved to a CSV file the owner can open in Excel, emergencies are flagged, and the simulator prints an alert for the owner when an emergency comes in. Nothing is missed, even when he cannot pick up.
 
+## Design
+
+**Use case diagram**
+
+- [Use case diagram](diagram(6).pdf)
+
+**Class diagram**
+
+- [Class diagram](diagram.pdf)
+
+**Sequence diagram**
+
+- [Sequence diagram](diagram(7).pdf)
+
 ## How to run it
 
 1. Compile all `.java` files in the folder.
