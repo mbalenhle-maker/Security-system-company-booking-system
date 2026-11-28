@@ -35,7 +35,7 @@ Each booking is saved to a CSV file the owner can open in Excel, emergencies are
 
 **Sequence diagram**
 
-- [Sequence diagram](diagram(7).pdf)
+- [Sequence diagram](diagram%20(7).pdf)
 
 ## How to run it
 
