@@ -6,7 +6,7 @@ import java.time.LocalDateTime;
 public class TestBooking {
    public static void main (String[] args) {
             // ---------- SETUP: one customer, one problem type ----------
-      Customer mbali = new Customer("Mbali","mbalenhlenella@gmail.com", "0616522193", "Stand-alone");
+      Customer mbali = new Customer("Mbali","mbalenhle@gmail.com", "0616522194", "Stand-alone");
       ProblemCategory mbalisProblem = new GarageProblem();
 
       // ---------- TEST 1: prompts are returned and displayed ----------
